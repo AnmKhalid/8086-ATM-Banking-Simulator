@@ -38,7 +38,7 @@ The balance uses a 16-bit word and is limited to 0–65,535.
 ## Screenshots
 
 ### 1. ATM Main Menu
-![ATM main menu](screenshots.zip/01-atm-main-menu.png)
+![ATM main menu](screenshots/01-atm-main-menu.png)
 
 ### 2. Check Balance
 ![Check balance](screenshots/02-check-balance.png)
